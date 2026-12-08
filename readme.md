@@ -1,5 +1,5 @@
 #Git Course
-learning the git course
+I am learning GitHub from main branch
 
 
 
